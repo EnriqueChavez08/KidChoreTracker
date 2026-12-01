@@ -1,5 +1,5 @@
 # 1. MVP Feature 1: Welcome message and preset list of daily chores
-print("Welcome to KidChore Tracker!")
+print("Welcome to KidChore Tracker 2026!")
 chores = [
     "Make your bed",
     "Brush your teeth",
