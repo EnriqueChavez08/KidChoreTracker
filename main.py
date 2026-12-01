@@ -1,7 +1,7 @@
 # 1. MVP Feature 1: Welcome message and preset list of daily chores
 print("Welcome to KidChore Tracker!")
 chores = [
-    "Mow the yard like the Mexican you are",
+    "Make your bed",
     "Brush your teeth",
     "Put away the dishes",
     "Wash your laundry",
@@ -9,7 +9,7 @@ chores = [
     "Take out the trash"
 ]
 completed_chores = [
-    "maowing the yard, you Mexican",
+    "making your bed",
     "brushing your teeth",
     "putting away the dishes",
     "washing your laundry",
